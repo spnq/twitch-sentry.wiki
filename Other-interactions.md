@@ -1,5 +1,6 @@
 # Redeem Points
 All users can redeem free points once a day with `!redeem` command. Subscribers can get 300 points and all the other can get 100 points.
+You can  also configure points amount in constants.json file.
 
 # Add Points to a User
 Broadcaster can add points to a user with `!add` command. 
