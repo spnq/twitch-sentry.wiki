@@ -12,11 +12,13 @@ $ npm install
 
 Register your bot as new user at twitch.com, then go to twitchapps.com/tmi, authorize it and save the token.
 
-Then go to config.js and change it accordingly: 
-```javascript
-exports.auth = ''; //Oauth you got from twitchapps.com/tmi
-exports.botName = ''; //Bot's nickname from twitch.com
-exports.channels = ['']; //Channels bot able to connect
-exports.testChannel = ''; //Value with a channel, using for testing purposes 
+Then go to config.json and change it accordingly: 
+```json
+{
+    "auth": "",
+    "botName": "",
+    "channels": [""],
+    "defaultChannel": ""
+}
 ```
 Once you done type `npm start at twitch-sentry directory`. After that you should see a message from your bot in the chat.
